@@ -1,0 +1,4 @@
+![alt text](image.png)
+
+
+TF IMAGEM DO TERMINAL, DANDO RETORNO NECESSARIO 
